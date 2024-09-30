@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@pndurette](https://github.com/pndurette) in [pndurette/gTTS](https://github.com/pndurette/gTTS).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # gTTS
 
 **gTTS** (*Google Text-to-Speech*), a Python library and CLI tool to interface with Google Translate's text-to-speech API. 
